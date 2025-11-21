@@ -23,8 +23,8 @@ function nope() {
         n.style.left = "30%";
         flag = 5;
     } else if (flag === 5) {
-        n.style.top = "50%";
-        n.style.left = "50%";
+        n.style.top = "80%";
+        n.style.left = "70%";
         flag = 6;
     } else {
         n.style.top = "70%";
