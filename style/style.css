@@ -1,24 +1,36 @@
-div#nao {
-    margin: 30px;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-83%, 380%);
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
 }
 
 h1 {
-    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
 }
 
-div {
-    text-align: center;
+.img-container img {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 12px;
 }
 
-img { 
-    width: 500px;
-    height: 300px;
+/* Centralização do botão SIM */
+#aceito {
+    margin-top: 20px;
 }
 
-div#aceito {
-    margin: 20px;
+/* Botão NÃO posicionado para movimento */
+#nao {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Ajuste de texto para telas menores */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.4rem;
+    }
 }
